@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Registration</title>
+  <style>
+    body {
+      margin: 10px;
+      padding: 90px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: url('sim.jpg') no-repeat center center fixed;
+      background-size:cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .form-container {
+      background: rgba(176, 44, 196, 0.92);
+      padding: 25px 30px;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      font-size: 20px;
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    form input[type="text"],
+    form input[type="time"],
+    form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .gender-group {
+      margin-bottom: 15px;
+    }
+
+    .gender-group input {
+      margin-right: 5px;
+    }
+
+    .gender-group label {
+      display: inline;
+      margin-right: 15px;
+      font-weight: normal;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #0a7cff;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #055ec4;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Good Day Lovelies 🌸❣️❣️❣️<br>Let’s Mark Our Daily Register</h1>
+
+    <form action="https://formspree.io/f/xnjnedgn" method="post">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="time">Time</label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location" required>
+
+      <label for="mood">Mood</label>
+      <input type="text" id="mood" name="mood" required>
+
+      <label>Gender</label>
+      <div class="gender-group">
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+      </div>
+
+      <label for="hobby">Hobby</label>
+      <input type="text" id="hobby" name="hobby" required>
+
+      <label for="prayer">Prayer for the Day</label>
+      <textarea id="prayer" name="prayer" rows="3" required></textarea>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </div>
+
+</body>
+</html>
